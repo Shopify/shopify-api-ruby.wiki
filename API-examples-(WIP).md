@@ -41,7 +41,9 @@ More info about Webhooks [here](http://docs.shopify.com/api/webhook).
     # (look for the documentation for more topics options)
     ShopifyAPI::Webhook.create(:topic => "app/uninstalled", :format  => "json", :address => "http://your-url.com/uninstall")
 
-### Recurring Subscription
+### Recurring Subscription Charge
+
+More info about Recurring Subscription Charge [here](http://docs.shopify.com/api/recurringapplicationcharge)
 
 Allows you to create/fetch recurring subscriptions on a store.
 
@@ -50,5 +52,4 @@ Allows you to create/fetch recurring subscriptions on a store.
 
     # gets all recurring charges (canceled or not)
     ShopifyAPI::RecurringApplicationCharge.all
-
 
