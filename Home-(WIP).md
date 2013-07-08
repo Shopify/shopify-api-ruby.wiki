@@ -1,0 +1,45 @@
+For first steps look for the README.rdoc file. 
+
+Considering you already have the shop `token` and the shop `url` (eg. "yourshopname.myshopify.com") and you activated the session using:
+
+    session = ShopifyAPI::Session.new("yourshopname.myshopify.com", "tokentokentoken")
+    session.valid?  # returns true
+
+    ShopifyAPI::Base.activate_session(session)
+
+After this point you can access the store data using `ShopifyAPI::#Class#Method`. The ShopifyAPI is a ActiveResource object, this means that all methods like `find`, `all`, `first`, `count` (and on) are available for use, including the `find` filters.
+
+Here is a list of available calls you can use:
+
+#### Get info about the Shop
+
+    ShopifyAPI::Shop.current
+
+#### Get 10 products 
+
+    ShopifyAPI::Product.find(:all, :params => {:limit => 10})
+
+#### Get last 10 orders
+
+    ShopifyAPI::Order.find(:all, :params => {:limit => 5, :order => "created_at DESC" })
+
+### ScriptTag
+
+More info about ScriptTag here (TODO add link).
+
+    # Create a new ScriptTag
+    ShopifyAPI::ScriptTag.create({:src => "http://your-url.com/script.js", :event => 'onload'})
+
+    # Find ScriptTag by src
+    ShopifyAPI::ScriptTag.find(:all, :params => {:src => "http://your-url.com/script.js"})
+
+### Webhook
+
+More info about Webhooks here (TODO add link)
+
+    # Create a Webhook to notify when the app is uninstalled 
+    # (look for the documentation for more topics options)
+    ShopifyAPI::Webhook.create(:topic => "app/uninstalled", :format  => "json", :address => "http://your-url.com/uninstall")
+
+
+
