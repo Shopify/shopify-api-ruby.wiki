@@ -41,15 +41,22 @@ More info about Webhooks [here](http://docs.shopify.com/api/webhook).
     # (look for the documentation for more topics options)
     ShopifyAPI::Webhook.create(:topic => "app/uninstalled", :format  => "json", :address => "http://your-url.com/uninstall")
 
+### One Time Charge
+
+More info about Application Charge [here](http://docs.shopify.com/api/applicationcharge).
+
+It allows you to make/get info about 1 time charges.
+
+    ShopifyAPI::ApplicationCharge.create({:name => "Super Duper Expensive action", :price => 100.0, :return_url => "http://super-duper.shopifyapps.com"})
+
 ### Recurring Subscription Charge
 
-More info about Recurring Subscription Charge [here](http://docs.shopify.com/api/recurringapplicationcharge)
+More info about Recurring Subscription Charge [here](http://docs.shopify.com/api/recurringapplicationcharge).
 
 Allows you to create/fetch recurring subscriptions on a store.
 
     # create a new subscription
-    ShopifyAPI::RecurringApplicationCharge.create({:name => "Basic Plan", :price => 5, :trial_days => 7})
+    ShopifyAPI::RecurringApplicationCharge.create({:name => "Basic Plan", :price => 15.0, :trial_days => 7})
 
     # gets all recurring charges (canceled or not)
     ShopifyAPI::RecurringApplicationCharge.all
-
