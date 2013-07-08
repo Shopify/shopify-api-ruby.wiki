@@ -25,7 +25,7 @@ Here is a list of available calls you can use:
 
 ### ScriptTag
 
-More info about ScriptTag here (TODO add link).
+More info about ScriptTag [here](http://docs.shopify.com/api/scripttag).
 
     # Create a new ScriptTag
     ShopifyAPI::ScriptTag.create({:src => "http://your-url.com/script.js", :event => 'onload'})
@@ -35,7 +35,7 @@ More info about ScriptTag here (TODO add link).
 
 ### Webhook
 
-More info about Webhooks here (TODO add link)
+More info about Webhooks [here](http://docs.shopify.com/api/webhook).
 
     # Create a Webhook to notify when the app is uninstalled 
     # (look for the documentation for more topics options)
@@ -50,6 +50,5 @@ Allows you to create/fetch recurring subscriptions on a store.
 
     # gets all recurring charges (canceled or not)
     ShopifyAPI::RecurringApplicationCharge.all
-
 
 
