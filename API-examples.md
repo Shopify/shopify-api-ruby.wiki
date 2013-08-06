@@ -71,3 +71,6 @@ More info about Metafields [here](http://docs.shopify.com/api/metafield)
 
     # Get first metafield
     ShopifyAPI::Metafield.first
+
+    # Get first product metafields
+    ShopifyAPI::Product.first.metafields
