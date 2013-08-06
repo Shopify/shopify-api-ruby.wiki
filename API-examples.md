@@ -65,7 +65,7 @@ Allows you to create/fetch recurring subscriptions on a store.
     # get all recurring charges (canceled or not)
     ShopifyAPI::RecurringApplicationCharge.all
 
-### Shop Metafiels
+### Metafields
 
 More info about Metafields [here](http://docs.shopify.com/api/metafield)
 
