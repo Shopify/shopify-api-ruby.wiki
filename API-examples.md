@@ -67,7 +67,7 @@ Allows you to create/fetch recurring subscriptions on a store.
 
 ### Shop Metafiels
 
-More info about Metafields [here]()
+More info about Metafields [here](http://docs.shopify.com/api/metafield)
 
     # Get first metafield
     ShopifyAPI::Metafield.first
