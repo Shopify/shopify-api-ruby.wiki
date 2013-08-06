@@ -74,3 +74,8 @@ More info about Metafields [here](http://docs.shopify.com/api/metafield)
 
     # Get first product metafields
     ShopifyAPI::Product.first.metafields
+
+    # Add metafield to product
+    metafield = ShopifyAPI::Metafield.new(...)
+    product = ShopifyAPI::Product.first
+    product.add_metafield(metafield)
