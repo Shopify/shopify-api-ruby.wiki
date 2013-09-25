@@ -76,6 +76,6 @@ More info about Metafields [here](http://docs.shopify.com/api/metafield)
     ShopifyAPI::Product.first.metafields
 
     # Add metafield to product
-    metafield = ShopifyAPI::Metafield.new(...)
+    metafield = ShopifyAPI::Metafield.new(key: "desired_key", namespace: "your_app_name", value: "The content!", value_type: "string")
     product = ShopifyAPI::Product.first
     product.add_metafield(metafield)
